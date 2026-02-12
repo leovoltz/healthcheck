@@ -1,0 +1,19 @@
+timeout_seconds: 5
+concurrency: 10
+retries: 1
+
+services:
+  - name: google
+    url: https://www.google.com
+    method: GET
+    expected_status: 200
+
+  - name: github
+    url: https://www.github.com
+    method: GET
+    expected_status: 200
+
+  - name: skatedeluxe
+    url: https://www.skatedeluxe.com
+    method: GET
+    expected_status: 200
